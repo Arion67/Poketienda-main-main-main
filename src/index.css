@@ -1,0 +1,256 @@
+:root {
+  --primary: #EE1515; 
+  --navbar: #1A237E; 
+  --bg-img: url('/images/Pokefondo.webp'); 
+  --banner: #EE1515; 
+  --card: rgba(255, 255, 255, 0.9); 
+  --text: #000; 
+  --footer: #212121;
+  --accent: #FFD600;
+}
+.btn-logout { background: #EE1515; color: white; padding: 5px 15px; border-radius: 20px; border: 2px solid #b31212; cursor: pointer; margin-left: 10px; font-weight: bold;}
+.btn-logout:hover { background: white; color: #EE1515; }
+.btn-rocket { background: transparent; border: 2px solid var(--accent); color: var(--text); padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 16px; transition: 0.3s; display: flex; align-items: center; justify-content: center; }
+.btn-rocket:hover { background: var(--accent); color: var(--navbar); font-weight: bold; }
+.btn-cart { background: transparent; border: 2px solid var(--accent); color: white; padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 16px; transition: 0.3s; display: flex; align-items: center; gap: 5px; }
+.btn-cart:hover { background: var(--accent); color: var(--navbar); font-weight: bold; }
+.user-welcome { color: #FFCB05; font-weight: bold; text-shadow: 1px 1px 2px black; }
+label { display: block; margin-bottom: 5px; font-weight: bold; color: #333; }
+.modo-rocket {
+  --primary: #900; --navbar: #000; --bg-img: url('/images/teamrocket fondo.jpg'); 
+  --banner: #333; --card: rgba(30,30,30,0.95); --text: #fff; --footer: #000;
+}
+body { 
+  font-family: 'Segoe UI', sans-serif; margin: 0; background: var(--bg-img) fixed center; 
+  background-size: cover; background-blend-mode: overlay; background-color: rgba(255, 255, 255, 0.5); 
+  text-align: center; transition: 0.5s; color: var(--text); padding-top: 60px; overflow-x: hidden; 
+}
+.navbar { background: var(--navbar); position: fixed; top: 0; width: 100%; padding: 10px 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+.nav-container { width: 95%; margin: auto; display: flex; align-items: center; justify-content: space-between; }
+.nav-logo { width: 35px; }
+.search-bar { position: relative; display: flex; align-items: center; }
+.search-bar input { padding: 8px 15px; border-radius: 20px; border: 2px solid var(--accent); width: 200px; outline: none; }
+.rotom-helper { position: absolute; filter: drop-shadow(0 0 10px var(--accent)); z-index: 100; pointer-events: none; animation: floatRotom 3s ease-in-out infinite; }
+@keyframes floatRotom { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-15px) rotate(10deg); } }
+.rotom-search { right: -50px; top: -35px; width: 65px; } 
+.rotom-cart { top: -40px; left: 10px; width: 85px; transform: rotate(-10deg); } 
+.rotom-whatsapp { bottom: 65px; right: 5px; width: 60px; } 
+.nav-links a { color: white; text-decoration: none; font-weight: bold; margin: 0 8px; font-size: 0.85rem; transition: 0.3s; }
+.nav-links a:hover { color: var(--accent); }
+.nav-icons { display: flex; align-items: center; gap: 15px; color: white; }
+.auth-links a { color: white; text-decoration: none; font-size: 0.75rem; border: 1px solid white; padding: 3px 8px; border-radius: 4px; margin-right: 5px; }
+header { background: var(--primary); padding: 15px; color: white; border-bottom: 4px solid var(--navbar); }
+.banner-color { background: var(--banner); color: white; padding: 10px; width: 95%; margin: 30px auto 10px auto; border-radius: 4px; text-align: left; padding-left: 25px; }
+.contenedor-slider { width: 95%; max-width: 1100px; margin: 10px auto 20px auto; overflow: hidden; border-radius: 10px; height: 320px; background: #000; position: relative; }
+.slider-anuncios { display: flex; width: 300%; height: 100%; transition: transform 0.5s ease-in-out; }
+.slide { width: 33.333%; height: 100%; }
+.slide img { width: 100%; height: 100%; object-fit: cover; }
+.super-oferta-card { background: var(--card); width: 95%; max-width: 900px; margin: 20px auto; padding: 25px; border-radius: 12px; box-shadow: 0 8px 25px rgba(0,0,0,0.2); border: 2px solid var(--accent); backdrop-filter: blur(5px); }
+.oferta-contenido { display: flex; flex-wrap: wrap; gap: 30px; align-items: center; }
+.oferta-imagen { position: relative; flex: 1; min-width: 250px; }
+.oferta-imagen img { width: 100%; border-radius: 8px; }
+.etiqueta-descuento { position: absolute; top: 10px; right: 10px; background: #EE1515; color: white; padding: 5px 15px; font-weight: bold; border-radius: 4px; }
+.oferta-texto { flex: 1.5; text-align: left; min-width: 300px; }
+.contenedor-precios { margin: 15px 0; }
+.precio-real { font-size: 2rem; font-weight: bold; color: #EE1515; }
+.precio-tachado { text-decoration: line-through; color: #777; margin-right: 10px; }
+.seccion-flexible { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; width: 95%; margin: auto; }
+.cuadro-central { background: var(--card); width: 420px; max-width: 90%; margin: 15px 0; padding: 20px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; gap: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+.cuadro-central img { width: 100%; border-radius: 8px; }
+.contenedor-cartas { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; padding: 10px; width: 95%; margin: auto; }
+.carta-box { background: var(--card); padding: 15px; border-radius: 12px; width: 220px; box-shadow: 0 4px 15px rgba(0,0,0,0.15); position: relative; transition: 0.3s; }
+.carta-box:hover { transform: translateY(-5px); }
+.carta-box img { width: 100%; border-radius: 8px; margin-top: 10px; }
+.badge-rareza { position: absolute; top: 10px; left: 10px; padding: 3px 8px; border-radius: 4px; color: white; font-size: 0.7rem; font-weight: bold; z-index: 5; }
+.rareza-vmax { background: linear-gradient(to right, #ff00cc, #3333ff); }
+.rareza-ex { background: #ff8c00; }
+.rareza-vintage { background: #4e342e; }
+.rareza-holo { background: linear-gradient(45deg, #b2ebf2, #e1bee7); color: #000; }
+.btn-comprar { background: var(--accent); border: 1px solid #000; padding: 10px; border-radius: 6px; font-weight: bold; width: 100%; cursor: pointer; color: black; transition: 0.3s; }
+.btn-comprar:hover { background: #fff; transform: scale(1.02); }
+.cart-window { position: fixed; top: 0; right: -400px; width: 320px; height: 100%; background: white; z-index: 3000; padding: 25px; transition: 0.5s; box-shadow: -5px 0 20px rgba(0,0,0,0.5); color: black; overflow-y: auto; text-align: left; }
+.cart-window.active { right: 0; }
+.btn-cerrar { background: #777; color: white; border: none; padding: 8px; width: 100%; margin-top: 10px; border-radius: 4px; cursor: pointer; }
+.whatsapp-container { position: fixed; bottom: 25px; right: 25px; z-index: 2000; }
+.whatsapp-btn { background: #25d366; width: 55px; height: 55px; border-radius: 50%; display: flex; justify-content: center; align-items: center; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+.whatsapp-btn img { width: 32px; }
+
+.accessibility-widget {
+  position: fixed;
+  bottom: 25px;
+  left: 25px;
+  z-index: 2500;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.accessibility-toggle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background: #FFD600;
+  color: #000;
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.accessibility-panel {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  width: 240px;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.95);
+  border-radius: 18px;
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.35);
+  color: #fff;
+  text-align: left;
+}
+
+.accessibility-widget.open .accessibility-panel {
+  display: flex;
+}
+
+.accessibility-option {
+  width: 100%;
+  border: 2px solid #FFD600;
+  background: #111;
+  color: #fff;
+  border-radius: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  font-weight: 700;
+  text-align: left;
+}
+
+.accessibility-option:hover,
+.accessibility-option:focus-visible {
+  background: #222;
+  outline: none;
+  border-color: #fff;
+}
+
+.accessibility-font-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.accessibility-font-controls .accessibility-option {
+  flex: 1;
+  text-align: center;
+}
+
+.accessibility-status {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: #FFD600;
+}
+
+.accessibility-contrast {
+  background-color: #000 !important;
+  color: #fff !important;
+  --primary: #000;
+  --navbar: #000;
+  --banner: #111;
+  --card: rgba(0, 0, 0, 0.95);
+  --text: #fff;
+  --footer: #000;
+  --accent: #FFD600;
+}
+
+body.accessibility-contrast,
+body.accessibility-contrast * {
+  color: #fff !important;
+}
+
+body.accessibility-contrast .btn-comprar {
+  background: #FFD600 !important;
+  color: #000 !important;
+  border-color: #fff !important;
+}
+
+body.accessibility-contrast .btn-cerrar,
+body.accessibility-contrast .accessibility-option {
+  background: #222 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+.btn-speech {
+  background: #000;
+  border: 2px solid #FFD600;
+  color: #FFD600;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-speech:hover,
+.btn-speech:focus-visible {
+  background: #111;
+  color: #fff;
+  outline: 2px solid #FFD600;
+  outline-offset: 2px;
+}
+
+.font-size-level-1 {
+  font-size: 1.05rem;
+}
+
+.font-size-level-2 {
+  font-size: 1.12rem;
+}
+
+footer { background: #121212; color: white; padding: 40px 0; margin-top: 50px; border-top: 5px solid #FFD600; text-align: center; }
+
+/* Estilos para input de carga de archivos (admin) */
+input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 6px 8px;
+  border: 2px solid #1A237E;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: 0.3s;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+input[type="file"]:hover {
+  border-color: #FFD600;
+  box-shadow: 0 0 8px rgba(255, 203, 5, 0.3);
+}
+
+input[type="file"]:focus {
+  outline: 2px solid #FFD600;
+  outline-offset: 2px;
+  border-color: #FFD600;
+}
+
+/* Estilo para la etiqueta cuando hay archivo seleccionado */
+input[type="file"]::file-selector-button {
+  background: #1A237E;
+  color: white;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.85rem;
+  margin-right: 8px;
+  transition: 0.3s;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: #FFD600;
+  color: #1A237E;
+}
